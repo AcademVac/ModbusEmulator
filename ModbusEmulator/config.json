@@ -1,0 +1,11 @@
+{
+  "Modbus": { 
+    "Port": 21316 
+  },
+  "Simulation": {
+    "TickIntervalMs": 100,
+    "LogIntervalSeconds": 5,
+    "InitialSetpointCelsius": 50.0,
+    "TAmbientCelsius": 20.0
+  }
+}
